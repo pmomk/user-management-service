@@ -1,6 +1,6 @@
 fastapi
 uvicorn[standard]
-sqlalchemy
+sqlalchemy>=2.0.0
 psycopg2-binary
 redis
 python-jose[cryptography]
@@ -13,3 +13,4 @@ pytest
 pytest-cov
 PyJWT
 email-validator
+asyncpg

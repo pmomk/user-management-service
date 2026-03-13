@@ -80,6 +80,4 @@ async def get_api_key_user(
 
     return api_key.user
 
-    request.state.user_id = str(api_key.user_id)
-    request.state.api_key_id = str(api_key.id)
-    return api_key.user
+    
