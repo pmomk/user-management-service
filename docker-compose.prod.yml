@@ -1,0 +1,7 @@
+services:
+  api:
+    image: ghcr.io/pmomk/module17-blog-api/blog-api:${IMAGE_TAG:-latest}
+    environment:
+      ENVIRONMENT: production
+      LOG_LEVEL: info
+    restart: unless-stopped

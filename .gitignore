@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtualenv
+venv/
+.env
+.env.test
+
+# Alembic cache
+alembic/versions/__pycache__/
+
+# Docker
+*.log
+
+# macOS
+.DS_Store
+
+# Coverage
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+
+
+venv/
+__pycache__/
+*.pyc
+.env
+*.db
+*.log
+.DS_Store
+EOF

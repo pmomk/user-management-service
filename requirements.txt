@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+redis
+python-jose[cryptography]
+passlib
+bcrypt
+python-multipart
+slowapi
+python-json-logger
+pytest
+pytest-cov
+PyJWT
+email-validator
